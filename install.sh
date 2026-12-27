@@ -2,10 +2,10 @@
 # install.sh - install a Banty Turnip driver on Pocknix (Retroid Pocket 5).
 #
 #   Download a prebuilt driver from the latest release (fast, no compiling):
-#     curl -fsSL https://raw.githubusercontent.com/OWNER/banty-turnip/main/install.sh | bash -s -- prebuilt banty-ultra
+#     curl -fsSL https://raw.githubusercontent.com/OWNER/turnip-a650-patches/main/install.sh | bash -s -- prebuilt banty-ultra
 #
 #   Build it on the console from source (30-90 minutes; patches are applied to a pinned Mesa snapshot):
-#     curl -fsSL https://raw.githubusercontent.com/OWNER/banty-turnip/main/install.sh | bash -s -- build ultra
+#     curl -fsSL https://raw.githubusercontent.com/OWNER/turnip-a650-patches/main/install.sh | bash -s -- build ultra+ubwc
 #
 # Read the script before piping it into a shell. Remove a driver again with:
 #     rm -rf ~/.local/share/pocknix/turnip/<name>
