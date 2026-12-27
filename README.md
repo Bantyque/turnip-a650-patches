@@ -23,7 +23,7 @@ curl -fsSL https://raw.githubusercontent.com/OWNER/turnip-a650-patches/main/inst
 Or build it on the console from source (30-90 minutes, close games first):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/turnip-a650-patches/main/install.sh | bash -s -- build ultra
+curl -fsSL https://raw.githubusercontent.com/OWNER/turnip-a650-patches/main/install.sh | bash -s -- build ultra+ubwc
 ```
 ## Credits
 
