@@ -27,6 +27,5 @@ curl -fsSL https://raw.githubusercontent.com/OWNER/turnip-a650-patches/main/inst
 ```
 ## Credits
 
-See [`CREDITS.md`](CREDITS.md): the patches come from the Armada project (two of them are marked as written with LLM
-assistance), the base is Mesa (MIT), the scripts are MIT. Not affiliated with Armada, Pocknix or Mesa.
+See [`CREDITS.md`](CREDITS.md): the patches come from the Armada and Pocknix projects, the base is Mesa (MIT), the scripts are MIT. 
 Use at your own risk.
